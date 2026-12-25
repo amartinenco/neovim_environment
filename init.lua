@@ -58,3 +58,13 @@ vim.keymap.set({'n', 't'}, '<C-q>', function()
     end
 end, { desc = 'Close terminal' })
 
+vim.keymap.set('n', '<C-a>', 'ggVG')
+
+-- Paste from system clipboard using Ctrl + Shift + V
+vim.keymap.set({'n', 'i'}, '<C-S-v>', '"+p')
+
+-- Select all
+vim.keymap.set('n', '<C-a>', 'ggVG')
+
+-- Copy selection to system clipboard
+vim.keymap.set('x', '<C-c>', '"+y')

@@ -2,11 +2,11 @@
 
 ## Setup
 
-1. Install Neovim and clangd:
+1. Install Neovim, clangd, wl-clipboard:
 
    ```bash
    sudo apt update
-   sudo apt install neovim clangd
+   sudo apt install neovim clangd wl-clipboard
    ```
 
 2. Create the configuration directory:
